@@ -1,0 +1,33 @@
+# Environment files
+.env
+.env.*
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Uploaded documents
+backend/uploads/
+
+# FAISS vector stores
+backend/vector_stores/
+
+# OS
+.DS_Store
+Thumbs.db

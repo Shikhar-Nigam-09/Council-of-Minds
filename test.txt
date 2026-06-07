@@ -1,0 +1,23 @@
+FastAPI is a modern Python framework.
+
+LangChain helps build AI applications.
+
+Groq provides very fast inference.
+
+LangChain is an open-source framework for building applications powered by large language models.
+
+It provides document loaders, text splitters, retrieval chains, vector stores, memory systems and agents.
+
+LangChain can be integrated with FAISS, Pinecone, Chroma, OpenAI and Groq.
+
+Artificial Intelligence (AI) is a branch of computer science.
+
+AI enables machines to simulate human intelligence.
+
+Machine learning is a subset of AI.
+
+Deep learning is a subset of machine learning.
+
+Neural networks are inspired by the human brain.
+
+Council of Minds is a multi-agent reasoning system.
